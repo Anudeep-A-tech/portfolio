@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Accent tokens so you can change the theme color once */
+:root {
+  --accent: #38bdf8;      /* sky-400 */
+  --accent-600: #0284c7;  /* sky-600 */
+  --glow: rgba(56,189,248,.35);
+}
+.dark:root {
+  --accent: #60a5fa;      /* blue-400 for dark */
+  --accent-600: #2563eb;  /* blue-600 for dark */
+  --glow: rgba(96,165,250,.45);
+}
+
+/* Shimmer for hero text gradient */
+@keyframes shimmer {
+  from { background-position: 0 0; }
+  to   { background-position: -200% 0; }
+}
+
+/* Tailwind preflight already present; ensure these are after @tailwind directives if you have them */
